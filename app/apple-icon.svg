@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <rect width="180" height="180" rx="40" fill="#0F2A3D"/>
+  <text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle"
+        font-family="Georgia, serif" font-size="100" font-style="italic"
+        fill="#FAF7F2">L</text>
+  <circle cx="135" cy="125" r="11" fill="#B89968"/>
+</svg>
