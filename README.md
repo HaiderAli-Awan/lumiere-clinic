@@ -1,5 +1,5 @@
 # Lumière Clinic
-
+# Live demo : lumiere-clinic-chi.vercel.app/
 A production-ready, luxurious Next.js 15 website for a premium healthcare clinic offering advanced dentistry and aesthetic medicine. Built with the App Router, React 19, TypeScript, Tailwind CSS, Shadcn UI primitives, Framer Motion, React Hook Form, and Zod.
 
 > Refined typography, generous whitespace, gold accents on an ivory canvas — designed to feel like a private members club, not a clinic waiting room.
